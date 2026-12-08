@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lemon Myrtle Studio</title>
+<meta name="description" content="Lemon Myrtle Studio — small, cozy story games.">
+<style>
+  :root { --bg:#faf6ec; --ink:#3b352c; --soft:#7a7062; --card:#fffdf7; --line:#e6dcc6; --accent:#c9653f; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#1f1c18; --ink:#efe8da; --soft:#b5ab9b; --card:#2a2621; --line:#3d372f; --accent:#e58a63; } }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family: -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; line-height:1.6; }
+  main { max-width:680px; margin:0 auto; padding:56px 16px 64px; }
+  header { display:flex; align-items:center; gap:16px; margin-bottom:40px; }
+  header img { width:72px; height:72px; border-radius:50%; border:1px solid var(--line); }
+  h1 { font-size:26px; margin:0; }
+  header p { margin:2px 0 0; color:var(--soft); }
+  .game { display:flex; gap:20px; align-items:center; background:var(--card); border:1px solid var(--line); border-radius:20px; padding:20px; }
+  .game img { width:112px; height:112px; border-radius:24px; flex:none; }
+  .game h2 { margin:0 0 4px; font-size:20px; }
+  .game p { margin:0 0 12px; color:var(--soft); font-size:15px; }
+  a.btn { display:inline-block; background:var(--accent); color:#fff; text-decoration:none; padding:8px 16px; border-radius:999px; font-size:14px; }
+  footer { margin-top:40px; color:var(--soft); font-size:14px; }
+  footer a { color:var(--soft); }
+  @media (max-width:480px) { .game { flex-direction:column; text-align:center; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="logo.jpg" alt="Lemon Myrtle Studio">
+    <div>
+      <h1>Lemon Myrtle Studio</h1>
+      <p>작고 따뜻한 이야기 게임을 만듭니다 · Small, cozy story games</p>
+    </div>
+  </header>
+
+  <section class="game">
+    <img src="danny.jpg" alt="대니의 크리스마스 아이콘">
+    <div>
+      <h2>대니의 크리스마스 · Danny's Christmas</h2>
+      <p>크리스마스이브 11시 59분, 멈춰 버린 집. 산타와 함께 시계를 다시 돌려 주세요.<br>A cozy Christmas escape room with Santa.</p>
+      <a class="btn" href="https://apps.apple.com/app/id6843556664">App Store</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>문의 · Contact: <a href="mailto:lemonmyrtle.games@gmail.com">lemonmyrtle.games@gmail.com</a><br>
+    <a href="https://smooth-platypus-857.notion.site/42d0db81c476802fbc8fd0b80a7565e7">고객 지원 · Support</a> ·
+    <a href="https://smooth-platypus-857.notion.site/42d0db81c47680e4ad9cfc79b537ef80">개인정보처리방침 · Privacy</a></p>
+    <p>© 2026 Lemon Myrtle Studio</p>
+  </footer>
+</main>
+</body>
+</html>
